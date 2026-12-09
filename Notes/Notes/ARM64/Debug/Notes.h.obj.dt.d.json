@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\aleksandrostanin\\desktop\\object-oriented-programming-main\\notes\\notes\\notes.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\aleksandrostanin\\desktop\\object-oriented-programming-main\\notes\\notes\\resource.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

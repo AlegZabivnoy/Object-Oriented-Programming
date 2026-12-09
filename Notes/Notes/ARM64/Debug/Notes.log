@@ -1,0 +1,12 @@
+﻿  Notes.cpp
+C:\Users\aleksandrostanin\Desktop\Object-Oriented-Programming-main\Notes\Notes\framework.h(18,25): warning C4129: ' ': unrecognized character escape sequence
+  (compiling source file 'Notes.cpp')
+  
+  NotesApp.cpp
+C:\Users\aleksandrostanin\Desktop\Object-Oriented-Programming-main\Notes\Notes\framework.h(18,25): warning C4129: ' ': unrecognized character escape sequence
+  (compiling source file 'NotesApp.cpp')
+  
+C:\Users\aleksandrostanin\Desktop\Object-Oriented-Programming-main\Notes\Notes\NotesApp.cpp(64,161): warning C4312: 'type cast': conversion from 'const int' to 'HMENU' of greater size
+C:\Users\aleksandrostanin\Desktop\Object-Oriented-Programming-main\Notes\Notes\NotesApp.cpp(75,116): warning C4312: 'type cast': conversion from 'const int' to 'HMENU' of greater size
+  Generating Code...
+  Notes.vcxproj -> C:\Users\aleksandrostanin\Desktop\Object-Oriented-Programming-main\Notes\ARM64\Debug\Notes.exe
